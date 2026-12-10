@@ -1,0 +1,682 @@
+{
+  "meta": {
+    "tileSize": 16,
+    "virtualResolution": "480x270",
+    "realWorldPhotosDir": "assets/real_world_references/",
+    "totalStages": 28
+  },
+  "stages": [
+    {
+      "stageNumber": 1,
+      "stageId": "stage_01_tiket_pulang",
+      "location": "Kosan Malang (Des 2021)",
+      "mode": "cutscene_dialogue",
+      "mapSize": "20x15",
+      "palette": [
+        "#2b3347",
+        "#4a5a78",
+        "#f4c97a"
+      ],
+      "realWorldRef": "01_malang_tugu.jpg",
+      "tileset": "Pixel Crawler Tavern interior + UiCozyFree",
+      "vfx": [
+        "lantern-glow"
+      ],
+      "gameplay": "Intro narration + WA chat choice (lu-gue).",
+      "landmarks": [
+        "Meja belajar kosan",
+        "Laptop jadwal tiket",
+        "Jendela malam Malang"
+      ]
+    },
+    {
+      "stageNumber": 2,
+      "stageId": "stage_02_salma_gaming",
+      "location": "Kosan Malang — Chat Malam (2022)",
+      "mode": "errand",
+      "mapSize": "20x15",
+      "palette": [
+        "#262b44",
+        "#5a6988",
+        "#ff9e64"
+      ],
+      "realWorldRef": "01_malang_tugu.jpg",
+      "tileset": "UiCozyFree + Super Pixel Effects",
+      "vfx": [
+        "round_sparkle_burst_001"
+      ],
+      "gameplay": "Mini-game ringan tebak buah ala Fruit Ninja & ganti nama kontak ke 'salma gaming'.",
+      "landmarks": [
+        "Layar HP pixel",
+        "Ikon Fruit Ninja & tombak Zilong"
+      ]
+    },
+    {
+      "stageNumber": 3,
+      "stageId": "stage_03_fp_ub_malang",
+      "location": "Fakultas Pertanian (FP UB) & Malang (2022)",
+      "mode": "exploration",
+      "mapSize": "40x30",
+      "palette": [
+        "#5d8c52",
+        "#c9b38c",
+        "#d9383a"
+      ],
+      "realWorldRef": "02_ub_gedung_rektorat.jpg",
+      "tileset": "The Fan-tasy Tileset + Cute_Fantasy_Free",
+      "vfx": [
+        "sunbeams",
+        "falling-leaves"
+      ],
+      "gameplay": "Explore kampus FP UB, jemput Salma di parkiran pakai motor Aerox 155cc merah.",
+      "landmarks": [
+        "Gedung Fakultas Pertanian UB",
+        "Taman kampus hijau",
+        "Parkiran motor Aerox 155 merah"
+      ]
+    },
+    {
+      "stageNumber": 4,
+      "stageId": "stage_04_bus_27trans",
+      "location": "Bus 27Trans (Malang -> Bogor, Akhir 2022)",
+      "mode": "cutscene_travel",
+      "mapSize": "30x15",
+      "palette": [
+        "#1e2749",
+        "#273469",
+        "#f5d796"
+      ],
+      "realWorldRef": "01_malang_tugu.jpg",
+      "tileset": "Custom 27Trans bus cabin parallax + Tol malam",
+      "vfx": [
+        "cloud-drift",
+        "lantern-glow"
+      ],
+      "gameplay": "Side-scrolling bus cutscene lintas Jawa, bagi croissant & obrolan malam (lu-gue).",
+      "landmarks": [
+        "Kabin sleeper/executive 27Trans",
+        "Lampu jalan tol malam",
+        "Snack box croissant"
+      ]
+    },
+    {
+      "stageNumber": 5,
+      "stageId": "stage_05_soekapi_7jan2023",
+      "location": "Soekapi, Ciapus, Bogor & Chat Malam (7–8 Jan 2023)",
+      "mode": "exploration_cutscene",
+      "mapSize": "32x24",
+      "palette": [
+        "#3e6b48",
+        "#8fb996",
+        "#f7c6c7"
+      ],
+      "realWorldRef": "10_soekapi_ciapus.jpg",
+      "tileset": "Cute_Fantasy_Free pine trees + Pixel Crawler cafe props",
+      "vfx": [
+        "sunbeams",
+        "round_heart_burst_001"
+      ],
+      "gameplay": "Jalan di antara pinus Soekapi Ciapus lalu transisi ke chat malam 7-8 Jan yang mengubah UI lu-gue -> aku-kamu.",
+      "landmarks": [
+        "Kafe kayu Soekapi",
+        "Deretan pohon pinus Ciapus",
+        "Siluet Gunung Salak"
+      ]
+    },
+    {
+      "stageNumber": 6,
+      "stageId": "stage_06_roadtrip_brv_ke_malang",
+      "location": "Tol Trans-Jawa (Bogor -> Malang, Honda BR-V Putih)",
+      "mode": "runner",
+      "mapSize": "40x15",
+      "palette": [
+        "#6fa8dc",
+        "#e8eef5",
+        "#7aa968"
+      ],
+      "realWorldRef": "01_malang_tugu.jpg",
+      "tileset": "Custom white Honda BR-V sprite + Trans-Java highway parallax",
+      "vfx": [
+        "sunbeams",
+        "cloud-drift"
+      ],
+      "gameplay": "Cozy highway road-trip cutscene/cruise: jaga stamina & pilih lagu playlist sampai gerbang tol Malang.",
+      "landmarks": [
+        "Honda BR-V putih",
+        "Papan rambu Tol Trans-Jawa",
+        "Rest Area KM"
+      ]
+    },
+    {
+      "stageNumber": 7,
+      "stageId": "stage_07_sigura_gura_cafe",
+      "location": "Kafe Sigura-gura, Malang (Feb–Apr 2023)",
+      "mode": "errand",
+      "mapSize": "24x18",
+      "palette": [
+        "#6b4423",
+        "#d4a373",
+        "#faedcd"
+      ],
+      "realWorldRef": "01_malang_tugu.jpg",
+      "tileset": "Pixel Crawler Tavern.png + Farm RPG food props",
+      "vfx": [
+        "cooking-simmer",
+        "lantern-glow"
+      ],
+      "gameplay": "Antar kopi & cemilan tanpa tumpah, lalu parkir Aerox merah di depan kafe.",
+      "landmarks": [
+        "Meja kayu hangat",
+        "Barista counter",
+        "Aerox 155 merah terparkir di luar"
+      ]
+    },
+    {
+      "stageNumber": 8,
+      "stageId": "stage_08_batu_aerox",
+      "location": "Kota Batu & Alun-Alun (Pertengahan 2023)",
+      "mode": "runner",
+      "mapSize": "40x20",
+      "palette": [
+        "#4a6b7c",
+        "#9ab5c1",
+        "#d9383a"
+      ],
+      "realWorldRef": "03_batu_alun_alun.jpg",
+      "tileset": "Cute_Fantasy_Free cliffs & pines + custom red Aerox 155cc",
+      "vfx": [
+        "fog-bank",
+        "cloud-drift"
+      ],
+      "gameplay": "Side-scroll berkabut naik Aerox 155 merah menghindari genangan menuju Bianglala Alun-Alun Batu.",
+      "landmarks": [
+        "Jalan menanjak berkabut",
+        "Bianglala Alun-Alun Batu",
+        "Aerox 155 merah"
+      ]
+    },
+    {
+      "stageNumber": 9,
+      "stageId": "stage_09_boss_skripsi_fp_ub",
+      "location": "Gedung FP UB — Boss Fight Skripsi (Mei–Agu 2023)",
+      "mode": "battle",
+      "mapSize": "30x17",
+      "palette": [
+        "#3b4d3b",
+        "#e6ccb2",
+        "#f2a65a"
+      ],
+      "realWorldRef": "02_ub_gedung_rektorat.jpg",
+      "tileset": "UIBundleFree freefantasy.png + Cute_Fantasy_Free Slimes & Skeletons",
+      "vfx": [
+        "magic-circle",
+        "lightning_strike_001",
+        "spell_heal_001"
+      ],
+      "gameplay": "3-wave JRPG battle: Sempro -> Semhas -> Sidang Komprehensif melawan Slime Revisi & Skeleton Deadline.",
+      "landmarks": [
+        "Ruang Sidang FP UB",
+        "Tumpukan draft skripsi",
+        "Meja penguji"
+      ]
+    },
+    {
+      "stageNumber": 10,
+      "stageId": "stage_10_pane_e_pane_parfum",
+      "location": "Pane e Pane, Malang (Agu 2023)",
+      "mode": "errand",
+      "mapSize": "24x18",
+      "palette": [
+        "#8c5a3c",
+        "#f3d5b5",
+        "#e07a5f"
+      ],
+      "realWorldRef": "01_malang_tugu.jpg",
+      "tileset": "Pixel Crawler Tavern.png + cozy bakery props",
+      "vfx": [
+        "candle-flame",
+        "round_sparkle_burst_002"
+      ],
+      "gameplay": "Pilih menu perayaan sidang komprehensif & serahkan item Kado Parfum ke Salma.",
+      "landmarks": [
+        "Etalase pastry Pane e Pane",
+        "Meja makan hangat",
+        "Kotak Kado Parfum"
+      ]
+    },
+    {
+      "stageNumber": 11,
+      "stageId": "stage_11_yudisium_fp_ub",
+      "location": "Yudisium FP UB (20 Sep 2023)",
+      "mode": "exploration",
+      "mapSize": "36x24",
+      "palette": [
+        "#4f772d",
+        "#ecf39e",
+        "#d4af37"
+      ],
+      "realWorldRef": "02_ub_gedung_rektorat.jpg",
+      "tileset": "The Fan-tasy Tileset plaza + UB monument props",
+      "vfx": [
+        "sunbeams",
+        "round_firework_burst_001"
+      ],
+      "gameplay": "Foto bareng di depan FP UB setelah Yudisium (belum wisuda) & kumpulkan ucapan teman.",
+      "landmarks": [
+        "Spanduk Yudisium FP UB",
+        "Halaman kampus hijau",
+        "Spot foto berdua"
+      ]
+    },
+    {
+      "stageNumber": 12,
+      "stageId": "stage_12_tol_malang_bogor",
+      "location": "Tol Malang–Bogor (Honda BR-V Putih, Sep/Okt 2023)",
+      "mode": "cutscene_travel",
+      "mapSize": "40x15",
+      "palette": [
+        "#e09f3e",
+        "#fff3b0",
+        "#546a7b"
+      ],
+      "realWorldRef": "01_malang_tugu.jpg",
+      "tileset": "White Honda BR-V sunset highway parallax",
+      "vfx": [
+        "sunbeams",
+        "cloud-drift"
+      ],
+      "gameplay": "Sunset road trip pulang membawa koper kosan dari Malang menuju gerbang Tol Bogor.",
+      "landmarks": [
+        "Honda BR-V putih penuh koper",
+        "Langit senja Tol Trans-Jawa",
+        "Gerbang keluar Bogor"
+      ]
+    },
+    {
+      "stageNumber": 13,
+      "stageId": "stage_13_puncak_cisarua",
+      "location": "Kebun Teh Puncak / Cisarua (Okt 2023)",
+      "mode": "exploration",
+      "mapSize": "36x24",
+      "palette": [
+        "#2d6a4f",
+        "#74c69d",
+        "#d8f3dc"
+      ],
+      "realWorldRef": "04_cisarua_puncak_kebun_teh.jpg",
+      "tileset": "Cute_Fantasy_Free hills & greenery",
+      "vfx": [
+        "fog-bank",
+        "sunbeams"
+      ],
+      "gameplay": "Jalan santai di perkebunan teh seminggu setelah pulang ke Bogor & foto pemandangan.",
+      "landmarks": [
+        "Hamparan kebun teh bertingkat",
+        "Gazebo kayu Puncak",
+        "Kabut tipis"
+      ]
+    },
+    {
+      "stageNumber": 14,
+      "stageId": "stage_14_kebun_raya_dan_ciomas",
+      "location": "Kebun Raya Bogor & Rumah Adzril di Ciomas (Nov–Des 2023)",
+      "mode": "exploration",
+      "mapSize": "36x26",
+      "palette": [
+        "#386641",
+        "#a7c957",
+        "#bc6c25"
+      ],
+      "realWorldRef": "05_kebun_raya_bogor.jpg",
+      "tileset": "The Fan-tasy Tileset trees & paths + Cute_Fantasy_Free blue-roof house",
+      "vfx": [
+        "rain",
+        "falling-leaves"
+      ],
+      "gameplay": "Jalan di bawah pohon raksasa Kebun Raya Bogor lalu berteduh di teras rumah Adzril di Ciomas.",
+      "landmarks": [
+        "Pohon beringin besar Kebun Raya",
+        "Jembatan merah",
+        "Teras rumah Adzril di Ciomas"
+      ]
+    },
+    {
+      "stageNumber": 15,
+      "stageId": "stage_15_anniv1_wa_vc",
+      "location": "1st Anniversary via WA & Video Call (7 Jan 2024)",
+      "mode": "cutscene_dialogue",
+      "mapSize": "20x15",
+      "palette": [
+        "#1d3557",
+        "#457b9d",
+        "#f1faee"
+      ],
+      "realWorldRef": "05_kebun_raya_bogor.jpg",
+      "tileset": "UiCozyFree split-screen room & phone frame",
+      "vfx": [
+        "lantern-glow",
+        "round_heart_burst_001"
+      ],
+      "gameplay": "Split-screen percakapan WA & Video Call 1st Anniversary sambil pilih jawaban yang menenangkan.",
+      "landmarks": [
+        "Meja kerja lembur Adzril",
+        "Layar Video Call Salma",
+        "Kalender 7 Januari 2024"
+      ]
+    },
+    {
+      "stageNumber": 16,
+      "stageId": "stage_16_glass_house_dinner",
+      "location": "The Glass House, Bogor (Jan 2024)",
+      "mode": "cutscene_dialogue",
+      "mapSize": "26x18",
+      "palette": [
+        "#3d2c2e",
+        "#e6b89c",
+        "#f4d35e"
+      ],
+      "realWorldRef": "06_the_glass_house_bogor.jpg",
+      "tileset": "Pixel Crawler Tavern interior re-tinted warm glasshouse",
+      "vfx": [
+        "candle-flame",
+        "rain"
+      ],
+      "gameplay": "Late Anniversary Dinner hangat dengan lilin meja & rintik hujan di balik kaca.",
+      "landmarks": [
+        "Dinding kaca tinggi The Glass House",
+        "Meja dinner romantis",
+        "Hujan Bogor di luar"
+      ]
+    },
+    {
+      "stageNumber": 17,
+      "stageId": "stage_17_musim_kerja_2024",
+      "location": "Bogor – Jakarta – Bandung (Feb–Mei 2024)",
+      "mode": "errand",
+      "mapSize": "28x18",
+      "palette": [
+        "#2b2d42",
+        "#8d99ae",
+        "#edf2f4"
+      ],
+      "realWorldRef": "08_krl_commuter_line.jpg",
+      "tileset": "Cozy office desk + chat notification bubbles",
+      "vfx": [
+        "lantern-glow",
+        "cloud-drift"
+      ],
+      "gameplay": "Mini-game singkat selesaikan tugas kerja sambil balas pesan penyemangat dari Salma.",
+      "landmarks": [
+        "Meja kerja & laptop",
+        "Notifikasi WA 'semangat kerja'",
+        "Kopi lembur"
+      ]
+    },
+    {
+      "stageNumber": 18,
+      "stageId": "stage_18_wisuda_ub_malang",
+      "location": "Wisuda Universitas Brawijaya, Malang (8–9 Jun 2024)",
+      "mode": "exploration",
+      "mapSize": "40x26",
+      "palette": [
+        "#1d3557",
+        "#d4af37",
+        "#f8edeb"
+      ],
+      "realWorldRef": "02_ub_gedung_rektorat.jpg",
+      "tileset": "The Fan-tasy Tileset campus plaza + graduation sprites",
+      "vfx": [
+        "sunbeams",
+        "round_firework_burst_002"
+      ],
+      "gameplay": "Reuni ke Malang untuk wisuda tertunda: 8 Juni Adzril, 9 Juni Salma berkebaya & toga.",
+      "landmarks": [
+        "Gedung Samantha Krida / Rektorat UB",
+        "Spot foto toga & kebaya",
+        "Buket bunga wisuda"
+      ]
+    },
+    {
+      "stageNumber": 19,
+      "stageId": "stage_19_bertahan_akhir_2024",
+      "location": "Museum Cikini, Jakarta & Bogor (Jul–Des 2024)",
+      "mode": "exploration",
+      "mapSize": "30x20",
+      "palette": [
+        "#5c5470",
+        "#dbd8e3",
+        "#c89f9c"
+      ],
+      "realWorldRef": "11_galeri_roh_jakarta.jpg",
+      "tileset": "The Fan-tasy Tileset brick facade + interior gallery tiles",
+      "vfx": [
+        "rain",
+        "falling-leaves"
+      ],
+      "gameplay": "Jalan santai melepas penat kerja di area Cikini dan ngobrol dari hati ke hati.",
+      "landmarks": [
+        "Bangunan klasik Cikini",
+        "Bangku taman teduh",
+        "Payung berdua"
+      ]
+    },
+    {
+      "stageNumber": 20,
+      "stageId": "stage_20_anniv2_bogor_bunga",
+      "location": "Kota Bogor & Toko Bunga (7 Jan 2025)",
+      "mode": "errand",
+      "mapSize": "32x20",
+      "palette": [
+        "#4a4e69",
+        "#f28482",
+        "#f6bd60"
+      ],
+      "realWorldRef": "05_kebun_raya_bogor.jpg",
+      "tileset": "The Fan-tasy Tileset street + Farm RPG flower stalls",
+      "vfx": [
+        "lantern-glow",
+        "round_heart_burst_001"
+      ],
+      "gameplay": "Jalan kaki keliling Bogor malam hari, mampir toko bunga & pilihkan buket terbaik untuk Salma.",
+      "landmarks": [
+        "Trotoar malam Kota Bogor",
+        "Toko bunga terang penuh warna",
+        "Buket bunga 2nd Anniversary"
+      ]
+    },
+    {
+      "stageNumber": 21,
+      "stageId": "stage_21_galeri_roh_jakarta",
+      "location": "Galeri ROH, Jl. Surabaya 66 Jakarta (Jan 2025)",
+      "mode": "errand",
+      "mapSize": "32x22",
+      "palette": [
+        "#f5f5f5",
+        "#d9d9d9",
+        "#4c3229"
+      ],
+      "realWorldRef": "11_galeri_roh_jakarta.jpg",
+      "tileset": "Clean white-cube gallery floor & framed pixel artworks",
+      "vfx": [
+        "sunbeams",
+        "round_sparkle_burst_003"
+      ],
+      "gameplay": "Amati 4 instalasi seni di Galeri ROH (dibaca Er-O-Ha) & dengarkan refleksi berdua.",
+      "landmarks": [
+        "Fasad kolonial modern Jl. Surabaya 66",
+        "Gallery Apple (white cube)",
+        "Gallery Orange berlangit-langit tinggi"
+      ]
+    },
+    {
+      "stageNumber": 22,
+      "stageId": "stage_22_muara_enim_kopi_salacca",
+      "location": "Muara Enim & Kopi Salacca, Cigombong (Apr–Jun 2025)",
+      "mode": "exploration",
+      "mapSize": "36x24",
+      "palette": [
+        "#3a5a40",
+        "#a3b18a",
+        "#f4d35e"
+      ],
+      "realWorldRef": "12_kopi_salacca_cigombong.jpg",
+      "tileset": "Cute_Fantasy_Free hills + white outdoor benches & yellow canopies",
+      "vfx": [
+        "sunbeams",
+        "cloud-drift"
+      ],
+      "gameplay": "Transisi peta ke Muara Enim (LDR dimulai), lalu cuti pulang & bersantai di Kopi Salacca Cigombong.",
+      "landmarks": [
+        "Kanopi kuning & bangku putih Kopi Salacca",
+        "Hamparan rumput & sawah Cigombong",
+        "Pemandangan bukit Gunung Salak"
+      ]
+    },
+    {
+      "stageNumber": 23,
+      "stageId": "stage_23_mabar_roblox_minecraft",
+      "location": "Kamar Muara Enim <-> Bogor (Jun–Sep 2025)",
+      "mode": "rhythm",
+      "mapSize": "28x16",
+      "palette": [
+        "#1b263b",
+        "#415a77",
+        "#778da9"
+      ],
+      "realWorldRef": "12_kopi_salacca_cigombong.jpg",
+      "tileset": "Split-screen cozy bedrooms + blocky pixel mini-game arena",
+      "vfx": [
+        "directional_music_burst_001",
+        "round_sparkle_burst_001"
+      ],
+      "gameplay": "Co-op rhythm/timing mabar Roblox & Minecraft lintas Sumatera-Bogor dengan gamepad baru.",
+      "landmarks": [
+        "Layar split-screen Muara Enim & Bogor",
+        "Avatar blocky Roblox/Minecraft",
+        "Gamepad baru Salma"
+      ]
+    },
+    {
+      "stageNumber": 24,
+      "stageId": "stage_24_krl_tanjung_barat",
+      "location": "KRL Commuter Line & Stasiun Tanjung Barat (2025–2026)",
+      "mode": "rhythm",
+      "mapSize": "34x16",
+      "palette": [
+        "#c1121f",
+        "#fdf0d5",
+        "#669bbc"
+      ],
+      "realWorldRef": "09_stasiun_tanjung_barat.jpg",
+      "tileset": "Custom KRL train interior + Stasiun Tanjung Barat skybridge",
+      "vfx": [
+        "rain",
+        "lantern-glow"
+      ],
+      "gameplay": "Rhythm jaga keseimbangan saat desek-desekan di KRL lalu perpisahan hangat di Stasiun Tanjung Barat sebelum ke Kampung Rambutan.",
+      "landmarks": [
+        "Gerbong KRL Commuter Line merah-putih",
+        "Peron & papan nama Stasiun Tanjung Barat",
+        "Skybridge menuju arah Kampung Rambutan"
+      ]
+    },
+    {
+      "stageNumber": 25,
+      "stageId": "stage_25_anniv3_prabowo_joke",
+      "location": "Video Call 3rd Anniversary LDR (7 Jan 2026)",
+      "mode": "rhythm",
+      "mapSize": "24x16",
+      "palette": [
+        "#2b2d42",
+        "#ef233c",
+        "#ffd166"
+      ],
+      "realWorldRef": "08_krl_commuter_line.jpg",
+      "tileset": "UiCozyFree phone video-call frame + interactive calendar 2027",
+      "vfx": [
+        "lantern-glow",
+        "round_heart_burst_001"
+      ],
+      "gameplay": "Jaga sinyal video call LDR, lalu pencet tombol '+10 Hari (Rumus Prabowo)' di kalender Jan 2027 dari Kamis 7 Jan ke Minggu 17 Jan!",
+      "landmarks": [
+        "Layar VC Muara Enim <-> Bogor",
+        "Kalender Januari 2027 interaktif",
+        "Lingkaran merah tanggal 17"
+      ]
+    },
+    {
+      "stageNumber": 26,
+      "stageId": "stage_26_curug_bogor",
+      "location": "Curug / Air Terjun Bogor (Jun 2026)",
+      "mode": "exploration",
+      "mapSize": "36x24",
+      "palette": [
+        "#2d6a4f",
+        "#48cae4",
+        "#caf0f8"
+      ],
+      "realWorldRef": "07_curug_bogor_waterfall.jpg",
+      "tileset": "Cute_Fantasy_Free cliffs, clear water pool & lush trees",
+      "vfx": [
+        "waterfall",
+        "water-sparkle",
+        "sunbeams"
+      ],
+      "gameplay": "Susuri jalan setapak ke curug lalu berenang & main air santai di kolam alami.",
+      "landmarks": [
+        "Air terjun bertingkat Bogor",
+        "Kolam renang alami jernih",
+        "Batu-batu pinggir sungai"
+      ]
+    },
+    {
+      "stageNumber": 27,
+      "stageId": "stage_27_prewedding_3ds",
+      "location": "Prewedding Pink & Denim, Bogor (Nov 2026)",
+      "mode": "errand",
+      "mapSize": "30x20",
+      "palette": [
+        "#f4acb7",
+        "#4a6fa5",
+        "#ffe5d9"
+      ],
+      "realWorldRef": "05_kebun_raya_bogor.jpg",
+      "tileset": "Warm film-look outdoor park + custom Nintendo 3DS prop",
+      "vfx": [
+        "sunbeams",
+        "round_sparkle_burst_002"
+      ],
+      "gameplay": "Pilih pose prewedding outfit Pink & Denim dengan filter film look dan properti Nintendo 3DS.",
+      "landmarks": [
+        "Outfit Pink & Denim serasi",
+        "Properti Nintendo 3DS",
+        "Frame kamera film look"
+      ]
+    },
+    {
+      "stageNumber": 28,
+      "stageId": "stage_28_braja_mustika_finale",
+      "location": "Braja Mustika Convention Centre, Bogor (17 Jan 2027)",
+      "mode": "exploration_finale",
+      "mapSize": "42x32",
+      "palette": [
+        "#4c3229",
+        "#bfa397",
+        "#d4af37"
+      ],
+      "realWorldRef": "06_the_glass_house_bogor.jpg",
+      "tileset": "The Fan-tasy Tileset pergola + MediavelFree gold trim + custom Pelaminan",
+      "vfx": [
+        "lantern-glow",
+        "round_heart_burst_001",
+        "round_firework_burst_002"
+      ],
+      "gameplay": "Jalan melewati pergola, lihat Dinding Kenangan di Rotunda Foyer, lalu melangkah bersama menuju Pelaminan -> Credits & Jelajah Bebas.",
+      "landmarks": [
+        "Pergola pintu masuk bunga",
+        "Rotunda Foyer & Dinding Kenangan",
+        "Panggung Pelaminan Mahogany & Gold"
+      ]
+    }
+  ]
+}

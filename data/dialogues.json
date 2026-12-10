@@ -1,0 +1,1067 @@
+{
+  "meta": {
+    "title": "Salma's Adventure",
+    "language": "id-ID",
+    "voiceMode": "single_narrator_adzril_only",
+    "elevenLabsModel": "eleven_multilingual_v2",
+    "note": "ONLY entries with speaker=='narrator' and vo==true are generated via ElevenLabs using Adzril's custom voice_id. All character dialogue uses cozy retro text blips.",
+    "subtitle": "Dari Tiket Pulang ke Pelaminan"
+  },
+  "stages": [
+    {
+      "stageId": "stage_01_tiket_pulang",
+      "stageNumber": 1,
+      "act": "Babak 1: Malang & Awal Cerita (2021–2022)",
+      "title": "Prolog — Urusan Tiket Pulang",
+      "dateLabel": "Desember 2021",
+      "location": "Kosan Malang",
+      "relationshipMode": "lu_gue",
+      "vfx": [
+        "lantern-glow"
+      ],
+      "lines": [
+        {
+          "id": "nar_01_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Halo. Aku Adzril—atau dulu Salma manggilnya Bojim. Sebelum kita melangkah bareng ke pelaminan tanggal 17 Januari 2027, aku mau ngajak kamu mundur sebentar ke Desember 2021 di Malang. Semuanya berawal dari satu chat paling biasa sedunia: urusan tiket pulang.",
+          "voText": "Halo. Aku Adzril, atau dulu Salma manggilnya Bojim. Sebelum kita melangkah bareng ke pelaminan tanggal tujuh belas Januari dua ribu dua puluh tujuh, aku mau ngajak kamu mundur sebentar ke Desember dua ribu dua puluh satu di Malang. Semuanya berawal dari satu chat paling biasa sedunia: urusan tiket pulang."
+        },
+        {
+          "id": "dlg_01_01",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "sal, lu jadi pulang tanggal berapa? tiket udah aman belum?"
+        },
+        {
+          "id": "dlg_01_02",
+          "speaker": "salma",
+          "vo": false,
+          "text": "haii jim, kayanya minggu depan deh, ini lagi liat-liat jadwal duluu."
+        },
+        {
+          "id": "dlg_01_03",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "okei, kabarin aja kalo butuh barengan atau mau nitip cek tiket."
+        },
+        {
+          "id": "dlg_01_04",
+          "speaker": "salma",
+          "vo": false,
+          "text": "okeedee, makasii yaa bojim!"
+        }
+      ],
+      "memoryUnlock": "mem_01"
+    },
+    {
+      "stageId": "stage_02_salma_gaming",
+      "stageNumber": 2,
+      "act": "Babak 1: Malang & Awal Cerita (2021–2022)",
+      "title": "Asal-Usul 'salma gaming'",
+      "dateLabel": "Awal 2022",
+      "location": "Kosan Malang (Chat Malam)",
+      "relationshipMode": "lu_gue",
+      "vfx": [
+        "round_sparkle_burst_001"
+      ],
+      "lines": [
+        {
+          "id": "nar_02_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Dari chat tiket itu, obrolan kita malah nyambung ke mana-mana. Aku inget banget kenapa aku namain kontaknya 'salma gaming' di HP aku: soalnya dia hobi banget main Fruit Ninja, terus cerita juga suka main Mobile Legends pakai Zilong—walaupun waktu itu kita nggak pernah mabar bareng.",
+          "voText": "Dari chat tiket itu, obrolan kita malah nyambung ke mana-mana. Aku inget banget kenapa aku namain kontaknya Salma Gaming di hape aku: soalnya dia hobi banget main Fruit Ninja, terus cerita juga suka main Mobile Legends pakai Zilong, walaupun waktu itu kita nggak pernah mabar bareng."
+        },
+        {
+          "id": "dlg_02_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "eh jim, lu tau ga sih aku kalo lagi gabut suka banget main Fruit Ninja wkwk, sama dulu di ML sering pake Zilong."
+        },
+        {
+          "id": "dlg_02_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "wkwkw user Zilong sama pendekar potong buah nih ceritanya? udah fix deh nama kontak lu di HP gue ganti jadi 'salma gaming'."
+        },
+        {
+          "id": "dlg_02_03",
+          "speaker": "salma",
+          "vo": false,
+          "text": "ihh apaansih bojim, yaudahh terserah lu deh wkwk."
+        }
+      ],
+      "memoryUnlock": "mem_02"
+    },
+    {
+      "stageId": "stage_03_fp_ub_malang",
+      "stageNumber": 3,
+      "act": "Babak 1: Malang & Awal Cerita (2021–2022)",
+      "title": "Kampus FP UB & Aerox Merah",
+      "dateLabel": "Pertengahan – Akhir 2022",
+      "location": "Fakultas Pertanian (FP UB) & Kota Malang",
+      "relationshipMode": "lu_gue",
+      "vfx": [
+        "sunbeams",
+        "falling-leaves"
+      ],
+      "lines": [
+        {
+          "id": "nar_03_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Sebagai sesama anak Fakultas Pertanian Universitas Brawijaya, makin hari kita makin sering ketemu di kampus dan muter-muter Malang naik motor Aerox 155 warna merah andalanku. Statusnya masih teman, masih lu-gue, tapi entah kenapa setiap harinya selalu kepikiran buat nyariin dia.",
+          "voText": "Sebagai sesama anak Fakultas Pertanian Universitas Brawijaya, makin hari kita makin sering ketemu di kampus dan muter-muter Malang naik motor Aerox seratus lima puluh lima warna merah andalanku. Statusnya masih teman, masih lu-gue, tapi entah kenapa setiap harinya selalu kepikiran buat nyariin dia."
+        },
+        {
+          "id": "dlg_03_01",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "sal, kelas di FP udah kelar? gue udah nunggu depan parkiran nih sama Aerox merah."
+        },
+        {
+          "id": "dlg_03_02",
+          "speaker": "salma",
+          "vo": false,
+          "text": "bentar jimm baru beress nih, oalahh kirain lu masih dikos!"
+        },
+        {
+          "id": "dlg_03_03",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "ngga lah, ayo cari makan dulu sebelum Malang hujan."
+        }
+      ],
+      "memoryUnlock": "mem_03"
+    },
+    {
+      "stageId": "stage_04_bus_27trans",
+      "stageNumber": 4,
+      "act": "Babak 1: Malang & Awal Cerita (2021–2022)",
+      "title": "Pulang ke Bogor Naik Bus 27Trans",
+      "dateLabel": "Akhir Desember 2022",
+      "location": "Bus 27Trans (Malang -> Bogor)",
+      "relationshipMode": "lu_gue",
+      "vfx": [
+        "cloud-drift",
+        "lantern-glow"
+      ],
+      "lines": [
+        {
+          "id": "nar_04_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Akhir tahun 2022, waktunya pulang ke Bogor. Kita naik bus 27Trans dari Malang menyusuri jalan tol panjang lintas Jawa. Di dalam kabin bus yang dingin sambil ngemil croissant dan dengerin musik, jarak Malang ke Bogor rasanya nggak sepanjang biasanya.",
+          "voText": "Akhir tahun dua ribu dua puluh dua, waktunya pulang ke Bogor. Kita naik bus dua tujuh Trans dari Malang menyusuri jalan tol panjang lintas Jawa. Di dalam kabin bus yang dingin sambil ngemil croissant dan dengerin musik, jarak Malang ke Bogor rasanya nggak sepanjang biasanya."
+        },
+        {
+          "id": "dlg_04_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "enak banget ya jim naik 27Trans, mana croissant-nya enak lagii."
+        },
+        {
+          "id": "dlg_04_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "asiikkk kan, tidur aja dulu sal, masih jauh sampe Bogor. nanti kalo udah deket gue bangunin."
+        },
+        {
+          "id": "dlg_04_03",
+          "speaker": "salma",
+          "vo": false,
+          "text": "okeedee, makasii yaa bojim."
+        }
+      ],
+      "memoryUnlock": null
+    },
+    {
+      "stageId": "stage_05_soekapi_7jan2023",
+      "stageNumber": 5,
+      "act": "Babak 2: Resmi Jadian & Masa Skripsi Malang (2023)",
+      "title": "Soekapi Ciapus & Malam 7–8 Januari 2023",
+      "dateLabel": "7–8 Januari 2023",
+      "location": "Soekapi, Ciapus, Bogor & Chat Tengah Malam",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "sunbeams",
+        "round_heart_burst_001"
+      ],
+      "lines": [
+        {
+          "id": "nar_05_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Lalu datanglah tanggal 7 Januari 2023. Siang itu kita main ke Soekapi di Ciapus, Bogor—duduk santai di antara pohon pinus kaki Gunung Salak. Di hari itulah semuanya jadi resmi. Dan malamnya, pas temennya ngeledekin dia di Botani Square, kita tutup malam itu lewat chat yang ngubah 'lu-gue' jadi 'aku-kamu' selamanya.",
+          "voText": "Lalu datanglah tanggal tujuh Januari dua ribu dua puluh tiga. Siang itu kita main ke Soekapi di Ciapus, Bogor, duduk santai di antara pohon pinus kaki Gunung Salak. Di hari itulah semuanya jadi resmi. Dan malamnya, pas temennya ngeledekin dia di Botani Square, kita tutup malam itu lewat chat yang ngubah lu-gue jadi aku-kamu selamanya."
+        },
+        {
+          "id": "dlg_05_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "tadi di botani dia kan nyebelin ngeledekin terus, ngomong kalo salma skrg udah punya pacar baru namanya bojim gituu."
+        },
+        {
+          "id": "dlg_05_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "hahahahah, emang kita pacaran sal?"
+        },
+        {
+          "id": "dlg_05_03",
+          "speaker": "salma",
+          "vo": false,
+          "text": "pacaran ga yaa... yaudah iyaa pacaran. emang tanggal jadiannya kapan?"
+        },
+        {
+          "id": "dlg_05_04",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "masa kaku2 banget kaya bocil sma aje jadian harus gini gitu... aku punya pacar."
+        },
+        {
+          "id": "dlg_05_05",
+          "speaker": "salma",
+          "vo": false,
+          "text": "selamat yaa kamu punya pacar."
+        },
+        {
+          "id": "dlg_05_06",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "kan km pacarnya."
+        },
+        {
+          "id": "nar_05_02",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Sejak 7 Januari 2023 itu, nggak ada lagi 'lu-gue'. Resmi sudah: aku, kamu, dan tanggal 7 Januari yang bakal selalu jadi hari spesial kita.",
+          "voText": "Sejak tujuh Januari dua ribu dua puluh tiga itu, nggak ada lagi lu-gue. Resmi sudah: aku, kamu, dan tanggal tujuh Januari yang bakal selalu jadi hari spesial kita."
+        }
+      ],
+      "memoryUnlock": "mem_04"
+    },
+    {
+      "stageId": "stage_06_roadtrip_brv_ke_malang",
+      "stageNumber": 6,
+      "act": "Babak 2: Resmi Jadian & Masa Skripsi Malang (2023)",
+      "title": "Road Trip Bogor -> Malang (Honda BR-V Putih)",
+      "dateLabel": "Awal 2023",
+      "location": "Tol Trans-Jawa (Bogor -> Malang)",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "sunbeams",
+        "cloud-drift"
+      ],
+      "lines": [
+        {
+          "id": "nar_06_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Liburan selesai, waktunya balik ke Malang buat nyelesain kuliah. Kali ini beda: kita road trip bareng nyetir mobil aku, Honda BR-V warna putih, melibas panjangnya Tol Trans-Jawa dari Bogor menuju Malang. Sepanjang tol, playlist nggak berhenti dan obrolan kita nggak pernah habis.",
+          "voText": "Liburan selesai, waktunya balik ke Malang buat nyelesain kuliah. Kali ini beda: kita road trip bareng nyetir mobil aku, Honda BR-V warna putih, melibas panjangnya Tol Trans-Jawa dari Bogor menuju Malang. Sepanjang tol, playlist nggak berhenti dan obrolan kita nggak pernah habis."
+        },
+        {
+          "id": "dlg_06_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "hati hati yaa sayang nyetirnyaa, kalo ngantuk bilang kita mampir rest area duluu."
+        },
+        {
+          "id": "dlg_06_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "siap sayaaaang, ditemenin kamu di sebelah gini mah anti ngantuk doonggg."
+        }
+      ],
+      "memoryUnlock": "mem_05"
+    },
+    {
+      "stageId": "stage_07_sigura_gura_cafe",
+      "stageNumber": 7,
+      "act": "Babak 2: Resmi Jadian & Masa Skripsi Malang (2023)",
+      "title": "Kafe Sigura-gura & Rutinitas Malang",
+      "dateLabel": "Februari – April 2023",
+      "location": "Kafe Sigura-gura & Sekitar FP UB",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "cooking-simmer",
+        "lantern-glow"
+      ],
+      "lines": [
+        {
+          "id": "nar_07_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Balik ke Malang sebagai pasangan, ritme kita jadi hangat banget. Pagi kuliah atau bimbingan di FP UB, sore boncengan naik Aerox 155 merah cari kopi di Sigura-gura atau makan bareng di tempat langganan. Sederhana, tapi selalu bikin kangen.",
+          "voText": "Balik ke Malang sebagai pasangan, ritme kita jadi hangat banget. Pagi kuliah atau bimbingan di Fakultas Pertanian UB, sore boncengan naik Aerox seratus lima puluh lima merah cari kopi di Sigura-gura atau makan bareng di tempat langganan. Sederhana, tapi selalu bikin kangen."
+        },
+        {
+          "id": "dlg_07_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "gantengku mau pesen kopi apa hari ini? aku yang bawain ke meja yaa."
+        },
+        {
+          "id": "dlg_07_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "okei sayaaaang, es kopi susu aja satu, awas tumpah yaa wkwkw."
+        }
+      ],
+      "memoryUnlock": null
+    },
+    {
+      "stageId": "stage_08_batu_aerox",
+      "stageNumber": 8,
+      "act": "Babak 2: Resmi Jadian & Masa Skripsi Malang (2023)",
+      "title": "Naik ke Kota Batu Bersama Aerox Merah",
+      "dateLabel": "Pertengahan 2023",
+      "location": "Jalan Menanjak & Alun-Alun Kota Batu",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "fog-bank",
+        "cloud-drift"
+      ],
+      "lines": [
+        {
+          "id": "nar_08_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Kalau kepala lagi penat sama urusan kuliah, pelarian terbaik kita selalu sama: gas Aerox merah nanjak ke Kota Batu. Udara dingin, kabut tipis, dan angin sore yang bikin lupa sejenak sama revisi.",
+          "voText": "Kalau kepala lagi penat sama urusan kuliah, pelarian terbaik kita selalu sama: gas Aerox merah nanjak ke Kota Batu. Udara dingin, kabut tipis, dan angin sore yang bikin lupa sejenak sama revisi."
+        },
+        {
+          "id": "dlg_08_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "dinginn banget sayanggg, pelan-pelan yaa kabutnya tebell!"
+        },
+        {
+          "id": "dlg_08_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "pegangan yang erat sayaaaaanggggggg, sebentar lagi nyampe Alun-Alun Batu!"
+        }
+      ],
+      "memoryUnlock": "mem_06"
+    },
+    {
+      "stageId": "stage_09_boss_skripsi_fp_ub",
+      "stageNumber": 9,
+      "act": "Babak 2: Resmi Jadian & Masa Skripsi Malang (2023)",
+      "title": "Boss Fight Skripsi FP UB (Sempro -> Semhas -> Kompre)",
+      "dateLabel": "Mei – Agustus 2023",
+      "location": "Gedung Fakultas Pertanian UB, Malang",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "magic-circle",
+        "lightning_strike_001",
+        "spell_heal_001"
+      ],
+      "lines": [
+        {
+          "id": "nar_09_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Dan inilah boss fight terbesar kita di Malang: skripsi di Fakultas Pertanian UB. Mulai dari Sempro, Semhas, sampai Sidang Komprehensif. Ada kalanya capek banget, revisi numpuk, tapi karena selalu saling jaga dan nyemangatin, satu per satu akhirnya lewat juga.",
+          "voText": "Dan inilah boss fight terbesar kita di Malang: skripsi di Fakultas Pertanian UB. Mulai dari Sempro, Semhas, sampai Sidang Komprehensif. Ada kalanya capek banget, revisi numpuk, tapi karena selalu saling jaga dan nyemangatin, satu per satu akhirnya lewat juga."
+        },
+        {
+          "id": "dlg_09_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "bismillah yaa sayang, aku deg-degan banget mau masuk ruang sidang kompre..."
+        },
+        {
+          "id": "dlg_09_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "kamu pasti bisa sayaaaang! aku tunggu di luar, selesai ini langsung kita rayain!"
+        }
+      ],
+      "memoryUnlock": "mem_07"
+    },
+    {
+      "stageId": "stage_10_pane_e_pane_parfum",
+      "stageNumber": 10,
+      "act": "Babak 2: Resmi Jadian & Masa Skripsi Malang (2023)",
+      "title": "Pane e Pane & Kado Parfum Usai Sidang Kompre",
+      "dateLabel": "Agustus 2023",
+      "location": "Pane e Pane, Malang",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "candle-flame",
+        "round_sparkle_burst_002"
+      ],
+      "lines": [
+        {
+          "id": "nar_10_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Begitu Salma resmi lulus Sidang Komprehensif, aku langsung ngajak dia merayakan ke Pane e Pane di Malang. Di meja hangat penuh pastry dan makanan enak itu, aku kasih kado parfum buat dia—tanda bangga aku sama perjuangannya.",
+          "voText": "Begitu Salma resmi lulus Sidang Komprehensif, aku langsung ngajak dia merayakan ke Pane e Pane di Malang. Di meja hangat penuh pastry dan makanan enak itu, aku kasih kado parfum buat dia, tanda bangga aku sama perjuangannya."
+        },
+        {
+          "id": "dlg_10_01",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "selamat lulus kompre sayaaaang! nih ada kado parfum buat kamuuu."
+        },
+        {
+          "id": "dlg_10_02",
+          "speaker": "salma",
+          "vo": false,
+          "text": "masyaallah makasii banyak gantengkuu! wangi bangett aku sukaaa!"
+        }
+      ],
+      "memoryUnlock": "mem_08"
+    },
+    {
+      "stageId": "stage_11_yudisium_fp_ub",
+      "stageNumber": 11,
+      "act": "Babak 2: Resmi Jadian & Masa Skripsi Malang (2023)",
+      "title": "Yudisium Fakultas Pertanian UB",
+      "dateLabel": "20 September 2023",
+      "location": "Fakultas Pertanian UB, Malang",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "sunbeams",
+        "round_firework_burst_001"
+      ],
+      "lines": [
+        {
+          "id": "nar_11_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Tanggal 20 September 2023: hari Yudisium. Belum wisuda—wisuda kita sengaja tunda ke tahun depan—tapi di momen yudisium ini rasanya lega luar biasa. Bab kuliah di Malang akhirnya resmi selesai.",
+          "voText": "Tanggal dua puluh September dua ribu dua puluh tiga: hari Yudisium. Belum wisuda, wisuda kita sengaja tunda ke tahun depan, tapi di momen yudisium ini rasanya lega luar biasa. Bab kuliah di Malang akhirnya resmi selesai."
+        },
+        {
+          "id": "dlg_11_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "alhamdulillah akhirnya yudisium juga ya sayang!"
+        },
+        {
+          "id": "dlg_11_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "keren banget pacar akuuu, yuk siap-siap beres-beres pulang ke Bogor!"
+        }
+      ],
+      "memoryUnlock": "mem_09"
+    },
+    {
+      "stageId": "stage_12_tol_malang_bogor",
+      "stageNumber": 12,
+      "act": "Babak 2: Resmi Jadian & Masa Skripsi Malang (2023)",
+      "title": "Pulang ke Bogor via Tol Malang–Bogor",
+      "dateLabel": "Akhir September / Oktober 2023",
+      "location": "Tol Trans-Jawa (Malang -> Bogor, Honda BR-V Putih)",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "sunbeams",
+        "cloud-drift"
+      ],
+      "lines": [
+        {
+          "id": "nar_12_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Barang-barang kosan penuh di bagasi Honda BR-V putih. Kita tinggalkan Malang dan melaju pulang lewat Tol Malang–Bogor. Ada rasa sedih ninggalin kota tempat kita ketemu, tapi juga semangat memulai babak baru di rumah.",
+          "voText": "Barang-barang kosan penuh di bagasi Honda BR-V putih. Kita tinggalkan Malang dan melaju pulang lewat Tol Malang Bogor. Ada rasa sedih ninggalin kota tempat kita ketemu, tapi juga semangat memulai babak baru di rumah."
+        },
+        {
+          "id": "dlg_12_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "engga kerasa ya sayang, habis ini kita pulang ke Bogor."
+        },
+        {
+          "id": "dlg_12_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "iyaa sayaaaang, nanti kalau kangen Malang kita balik lagi pas wisuda tahun depan."
+        }
+      ],
+      "memoryUnlock": null
+    },
+    {
+      "stageId": "stage_13_puncak_cisarua",
+      "stageNumber": 13,
+      "act": "Babak 3: Bogor, Wisuda Tertunda & Tahun Perjuangan (2023–2024)",
+      "title": "Seminggu Setelah Pulang: Kebun Teh Puncak",
+      "dateLabel": "Oktober 2023",
+      "location": "Cisarua / Kebun Teh Puncak, Bogor",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "fog-bank",
+        "sunbeams"
+      ],
+      "lines": [
+        {
+          "id": "nar_13_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Seminggu setelah sampai di Bogor dan selesai beres-beres, kita nyempetin jalan santai ke Puncak. Hamparan kebun teh Cisarua dan udara dinginnya jadi penutup paling pas setelah bulan-bulan panjang urus skripsi.",
+          "voText": "Seminggu setelah sampai di Bogor dan selesai beres-beres, kita nyempetin jalan santai ke Puncak. Hamparan kebun teh Cisarua dan udara dinginnya jadi penutup paling pas setelah bulan-bulan panjang urus skripsi."
+        },
+        {
+          "id": "dlg_13_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "adem banget ya sayang di sini, akhirnya bisa napas lega habis yudisium."
+        },
+        {
+          "id": "dlg_13_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "asiikkk kan, foto dulu yuk mumpung kabutnya belum turun!"
+        }
+      ],
+      "memoryUnlock": "mem_10"
+    },
+    {
+      "stageId": "stage_14_kebun_raya_dan_ciomas",
+      "stageNumber": 14,
+      "act": "Babak 3: Bogor, Wisuda Tertunda & Tahun Perjuangan (2023–2024)",
+      "title": "Kebun Raya Bogor & Rumah Aku di Ciomas",
+      "dateLabel": "November – Desember 2023",
+      "location": "Kebun Raya Bogor & Rumah Adzril di Ciomas",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "rain",
+        "falling-leaves"
+      ],
+      "lines": [
+        {
+          "id": "nar_14_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Menjelang akhir 2023, ritme kita pindah ke Bogor. Jalan-jalan santai di bawah pohon besar Kebun Raya Bogor, kadang kehujanan khas Kota Hujan, terus mampir main ke rumah aku di Ciomas sambil ngobrolin rencana masa depan.",
+          "voText": "Menjelang akhir dua ribu dua puluh tiga, ritme kita pindah ke Bogor. Jalan-jalan santai di bawah pohon besar Kebun Raya Bogor, kadang kehujanan khas Kota Hujan, terus mampir main ke rumah aku di Ciomas sambil ngobrolin rencana masa depan."
+        },
+        {
+          "id": "dlg_14_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "bogor hujan lagi deh sayang, untung udah nyampe rumah kamu di Ciomas."
+        },
+        {
+          "id": "dlg_14_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "iyaa sayaaaang, sini ngadem dulu sambil nunggu hujan reda."
+        }
+      ],
+      "memoryUnlock": null
+    },
+    {
+      "stageId": "stage_15_anniv1_wa_vc",
+      "stageNumber": 15,
+      "act": "Babak 3: Bogor, Wisuda Tertunda & Tahun Perjuangan (2023–2024)",
+      "title": "1st Anniversary via WhatsApp & Video Call",
+      "dateLabel": "7 Januari 2024",
+      "location": "Layar HP (WhatsApp & Video Call)",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "lantern-glow",
+        "round_heart_burst_001"
+      ],
+      "lines": [
+        {
+          "id": "nar_15_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "7 Januari 2024, genap satu tahun kita bareng. Jujur, waktu itu aku lagi sibuk banget sama kerjaan sampai belum bisa langsung ketemu di hari-H. Jadi kita rayain dulu lewat chat WhatsApp dan video call—sempat sedikit salah paham, tapi tetap ditutup dengan janji untuk nebus makan malam bareng.",
+          "voText": "Tujuh Januari dua ribu dua puluh empat, genap satu tahun kita bareng. Jujur, waktu itu aku lagi sibuk banget sama kerjaan sampai belum bisa langsung ketemu di hari-H. Jadi kita rayain dulu lewat chat WhatsApp dan video call, sempat sedikit salah paham, tapi tetap ditutup dengan janji untuk nebus makan malam bareng."
+        },
+        {
+          "id": "dlg_15_01",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "maaf ya sayaaaang belum bisa ngerayain anniv kita langsung hari ini, di sela-sela sibuk aku tetap nyiapin kado buat kita kok."
+        },
+        {
+          "id": "dlg_15_02",
+          "speaker": "salma",
+          "vo": false,
+          "text": "happy anniversary yaa sayang yang ke-1 tahun, semoga kamu kuat ngadepin aku terus hehe."
+        }
+      ],
+      "memoryUnlock": null
+    },
+    {
+      "stageId": "stage_16_glass_house_dinner",
+      "stageNumber": 16,
+      "act": "Babak 3: Bogor, Wisuda Tertunda & Tahun Perjuangan (2023–2024)",
+      "title": "Late Anniversary Dinner di The Glass House",
+      "dateLabel": "Januari 2024",
+      "location": "The Glass House, Bogor",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "candle-flame",
+        "rain"
+      ],
+      "lines": [
+        {
+          "id": "nar_16_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Akhirnya janji itu terbayar. Kita gelar late anniversary dinner di The Glass House, Bogor. Lampu kuning hangat, kaca tinggi dengan rintik hujan di luar, dan senyum Salma di seberang meja bikin semua lelah minggu itu langsung hilang.",
+          "voText": "Akhirnya janji itu terbayar. Kita gelar late anniversary dinner di The Glass House, Bogor. Lampu kuning hangat, kaca tinggi dengan rintik hujan di luar, dan senyum Salma di seberang meja bikin semua lelah minggu itu langsung hilang."
+        },
+        {
+          "id": "dlg_16_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "akhirnya jadi juga dinner anniv pertama kita ya gantengkuu!"
+        },
+        {
+          "id": "dlg_16_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "happy late anniversary sayaaaaanggggggg, maaf ya kemarin sempat telat."
+        }
+      ],
+      "memoryUnlock": "mem_11"
+    },
+    {
+      "stageId": "stage_17_musim_kerja_2024",
+      "stageNumber": 17,
+      "act": "Babak 3: Bogor, Wisuda Tertunda & Tahun Perjuangan (2023–2024)",
+      "title": "Musim Kerja Keras & Saling Semangatin",
+      "dateLabel": "Februari – Mei 2024",
+      "location": "Bogor – Jakarta – Bandung",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "lantern-glow",
+        "cloud-drift"
+      ],
+      "lines": [
+        {
+          "id": "nar_17_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Memasuki paruh awal 2024, hidup makin terasa dewasa. Aku sibuk banget kerja sampai sering lembur dan dinas luar kota, sementara Salma juga terus berjuang dan selalu jadi penyemangat nomor satu tiap pagi dan malam.",
+          "voText": "Memasuki paruh awal dua ribu dua puluh empat, hidup makin terasa dewasa. Aku sibuk banget kerja sampai sering lembur dan dinas luar kota, sementara Salma juga terus berjuang dan selalu jadi penyemangat nomor satu tiap pagi dan malam."
+        },
+        {
+          "id": "dlg_17_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "semangat yaa kerja hari ini sayangku cintaku gantengku, semoga cepet beress!"
+        },
+        {
+          "id": "dlg_17_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "makasih sayaaaang, kalau bukan buat serius sama kamu buat apa aku kerja keras kayak ginii."
+        }
+      ],
+      "memoryUnlock": null
+    },
+    {
+      "stageId": "stage_18_wisuda_ub_malang",
+      "stageNumber": 18,
+      "act": "Babak 3: Bogor, Wisuda Tertunda & Tahun Perjuangan (2023–2024)",
+      "title": "Balik ke Malang: Wisuda UB!",
+      "dateLabel": "8–9 Juni 2024",
+      "location": "Universitas Brawijaya, Malang",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "sunbeams",
+        "round_firework_burst_002"
+      ],
+      "lines": [
+        {
+          "id": "nar_18_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Pertengahan 2024, akhirnya kita balik lagi ke Malang buat wisuda yang sempat tertunda! Tanggal 8 Juni giliran aku yang wisuda, dan besoknya tanggal 9 Juni giliran Salma tampil cantik banget pakai kebaya dan toga. Rasanya nostalgia banget bisa kembali ke kota tempat semuanya bermula.",
+          "voText": "Pertengahan dua ribu dua puluh empat, akhirnya kita balik lagi ke Malang buat wisuda yang sempat tertunda! Tanggal delapan Juni giliran aku yang wisuda, dan besoknya tanggal sembilan Juni giliran Salma tampil cantik banget pakai kebaya dan toga. Rasanya nostalgia banget bisa kembali ke kota tempat semuanya bermula."
+        },
+        {
+          "id": "dlg_18_01",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "selamat yaa sayaaaang kamu akhirnya wisudaa! cantik banget pakai kebaya!"
+        },
+        {
+          "id": "dlg_18_02",
+          "speaker": "salma",
+          "vo": false,
+          "text": "selamat wisuda juga gantengkuu! akhirnya kita pakai toga bareng di Malang!"
+        }
+      ],
+      "memoryUnlock": "mem_12"
+    },
+    {
+      "stageId": "stage_19_bertahan_akhir_2024",
+      "stageNumber": 19,
+      "act": "Babak 3: Bogor, Wisuda Tertunda & Tahun Perjuangan (2023–2024)",
+      "title": "Tekanan Kerja, Museum Cikini & Tetap Bertahan",
+      "dateLabel": "Juli – Desember 2024",
+      "location": "Jakarta (Cikini) & Bogor",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "rain",
+        "falling-leaves"
+      ],
+      "lines": [
+        {
+          "id": "nar_19_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Paruh kedua 2024 nggak selalu mulus. Tekanan kerjaan makin berat, kadang bikin kita capek dan sempat debat. Tapi di sela-selanya kita tetap nyari waktu buat jalan ke Jakarta dan museum di Cikini, belajar saling mengerti, dan memilih untuk tetap bertahan.",
+          "voText": "Paruh kedua dua ribu dua puluh empat nggak selalu mulus. Tekanan kerjaan makin berat, kadang bikin kita capek dan sempat debat. Tapi di sela-selanya kita tetap nyari waktu buat jalan ke Jakarta dan museum di Cikini, belajar saling mengerti, dan memilih untuk tetap bertahan."
+        },
+        {
+          "id": "dlg_19_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "kamu keren dan hebat banget sayang karena bisa bertahan dari tekanan kerjaan, aku doain lancar terus yaa."
+        },
+        {
+          "id": "dlg_19_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "makasih udah selalu ada buat aku ya sayaaaang, yuk kita lanjutin terus ke jenjang yang lebih serius."
+        }
+      ],
+      "memoryUnlock": null
+    },
+    {
+      "stageId": "stage_20_anniv2_bogor_bunga",
+      "stageNumber": 20,
+      "act": "Babak 4: 2nd Anniversary, Galeri ROH & Era LDR (2025)",
+      "title": "2nd Anniversary: Jalan Kaki di Bogor & Beli Bunga",
+      "dateLabel": "7 Januari 2025",
+      "location": "Kota Bogor & Toko Bunga",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "lantern-glow",
+        "round_heart_burst_001"
+      ],
+      "lines": [
+        {
+          "id": "nar_20_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "7 Januari 2025, anniversary kita yang kedua. Lucu sekaligus mengharukan kalau diinget: waktu itu aku baru banget kena layoff, jadi kantong lagi seret-seretnya. Tapi kita tetap jalan santai keliling Bogor, mampir ke toko bunga, dan aku tetap beliin Salma bunga. Dan dia bahagia banget—di situ aku makin yakin, dia orang yang tepat di saat susah maupun senang.",
+          "voText": "Tujuh Januari dua ribu dua puluh lima, anniversary kita yang kedua. Lucu sekaligus mengharukan kalau diinget: waktu itu aku baru banget kena layoff, jadi kantong lagi seret-seretnya. Tapi kita tetap jalan santai keliling Bogor, mampir ke toko bunga, dan aku tetap beliin Salma bunga. Dan dia bahagia banget, di situ aku makin yakin, dia orang yang tepat di saat susah maupun senang."
+        },
+        {
+          "id": "dlg_20_01",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "happy anniversary ke-2 sayaaaang! maaf ya lagi seret banget cuma bisa ajak jalan di Bogor sama beliin bunga ini."
+        },
+        {
+          "id": "dlg_20_02",
+          "speaker": "salma",
+          "vo": false,
+          "text": "iyaa gapapa sayang, terimakasih banyak untuk bunganya! aku suka dan senang banget, aku mau mengusahakan hubungan ini terus sampai tua."
+        }
+      ],
+      "memoryUnlock": "mem_13"
+    },
+    {
+      "stageId": "stage_21_galeri_roh_jakarta",
+      "stageNumber": 21,
+      "act": "Babak 4: 2nd Anniversary, Galeri ROH & Era LDR (2025)",
+      "title": "Re-Celebrate 2nd Anniversary di Galeri ROH",
+      "dateLabel": "Januari 2025",
+      "location": "Galeri ROH (Jl. Surabaya 66, Jakarta)",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "sunbeams",
+        "round_sparkle_burst_003"
+      ],
+      "lines": [
+        {
+          "id": "nar_21_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Tak lama setelahnya, kita rayain ulang anniversary kedua dengan jalan-jalan seni ke Galeri ROH di Jakarta. Ruang pamer yang tenang dan estetik bikin kita bisa ngobrol pelan sambil menikmati karya seni—rasanya benar-benar berbunga-bunga lagi.",
+          "voText": "Tak lama setelahnya, kita rayain ulang anniversary kedua dengan jalan-jalan seni ke Galeri Er-O-Ha di Jakarta. Ruang pamer yang tenang dan estetik bikin kita bisa ngobrol pelan sambil menikmati karya seni, rasanya benar-benar berbunga-bunga lagi."
+        },
+        {
+          "id": "dlg_21_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "seru banget ya sayang di Galeri ROH, terimakasih sudah merayakan anniversary kita yang ke-2!"
+        },
+        {
+          "id": "dlg_21_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "sama-sama sayaaaang, pulang naik kereta tadi aku beneran ngerasa berbunga-bunga lagii wkwkw."
+        }
+      ],
+      "memoryUnlock": "mem_14"
+    },
+    {
+      "stageId": "stage_22_muara_enim_kopi_salacca",
+      "stageNumber": 22,
+      "act": "Babak 4: 2nd Anniversary, Galeri ROH & Era LDR (2025)",
+      "title": "LDR Muara Enim & Rehat di Kopi Salacca Cigombong",
+      "dateLabel": "April – Juni 2025",
+      "location": "Muara Enim (Sumatera) & Kopi Salacca, Cigombong",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "sunbeams",
+        "cloud-drift"
+      ],
+      "lines": [
+        {
+          "id": "nar_22_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "April 2025, babak baru dimulai: aku dapat kerjaan dan harus merantau ke Muara Enim, Sumatera. LDR lintas pulau pun resmi dimulai. Makanya setiap kali aku dapat jatah pulang ke Bogor—seperti Juni 2025 pas kita ngopi santai di Kopi Salacca, Cigombong—setiap menitnya selalu terasa berharga banget.",
+          "voText": "April dua ribu dua puluh lima, babak baru dimulai: aku dapat kerjaan dan harus merantau ke Muara Enim, Sumatera. LDR lintas pulau pun resmi dimulai. Makanya setiap kali aku dapat jatah pulang ke Bogor, seperti Juni dua ribu dua puluh lima pas kita ngopi santai di Kopi Salacca, Cigombong, setiap menitnya selalu terasa berharga banget."
+        },
+        {
+          "id": "dlg_22_01",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "ke Kopi Salacca yu sayaaaang, mumpung aku lagi pulang ke Bogor sebelum balik lagi ke Muara Enim."
+        },
+        {
+          "id": "dlg_22_02",
+          "speaker": "salma",
+          "vo": false,
+          "text": "ayooo sayang, enak banget pemandangan bukitnya di sini, biar energi kamu full lagi yaa."
+        }
+      ],
+      "memoryUnlock": "mem_15"
+    },
+    {
+      "stageId": "stage_23_mabar_roblox_minecraft",
+      "stageNumber": 23,
+      "act": "Babak 4: 2nd Anniversary, Galeri ROH & Era LDR (2025)",
+      "title": "Mabar Roblox & Minecraft saat LDR",
+      "dateLabel": "Juni – September 2025",
+      "location": "Kamar Muara Enim <-> Kamar Bogor (Online)",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "directional_music_burst_001",
+        "round_sparkle_burst_001"
+      ],
+      "lines": [
+        {
+          "id": "nar_23_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Di pertengahan 2025, akhirnya 'salma gaming' beneran mabar sama aku! Biar LDR Muara Enim–Bogor nggak kerasa sepi, malam-malam kita diisi mabar Roblox dan Minecraft sambil teleponan—sampai aku beliin gamepad baru buat dia biar mainnya makin jago.",
+          "voText": "Di pertengahan dua ribu dua puluh lima, akhirnya Salma Gaming beneran mabar sama aku! Biar LDR Muara Enim Bogor nggak kerasa sepi, malam-malam kita diisi mabar Roblox dan Minecraft sambil teleponan, sampai aku beliin gamepad baru buat dia biar mainnya makin jago."
+        },
+        {
+          "id": "dlg_23_01",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "donlot roblox kita mabar sayaaaang, malam nanti selamat main roblox pakai gamepad baruu hihi."
+        },
+        {
+          "id": "dlg_23_02",
+          "speaker": "salma",
+          "vo": false,
+          "text": "xixixi makasii banyak gantengkuu selalu mau nemenin aku main Roblox sama Minecraft!"
+        }
+      ],
+      "memoryUnlock": null
+    },
+    {
+      "stageId": "stage_24_krl_tanjung_barat",
+      "stageNumber": 24,
+      "act": "Babak 4: 2nd Anniversary, Galeri ROH & Era LDR (2025)",
+      "title": "KRL Desek-Desekan & Stasiun Tanjung Barat",
+      "dateLabel": "2025 – 2026",
+      "location": "KRL Commuter Line & Stasiun Tanjung Barat",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "rain",
+        "lantern-glow"
+      ],
+      "lines": [
+        {
+          "id": "nar_24_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Ada satu ritual paling bikin haru tiap kali masa cutiku habis dan aku harus balik ke Muara Enim. Karena aku naik bus dari Terminal Kampung Rambutan, Salma selalu rela ikut desek-desekan naik KRL Commuter Line dan nemenin aku sampai Stasiun Tanjung Barat sebelum aku lanjut ke terminal.",
+          "voText": "Ada satu ritual paling bikin haru tiap kali masa cutiku habis dan aku harus balik ke Muara Enim. Karena aku naik bus dari Terminal Kampung Rambutan, Salma selalu rela ikut desek-desekan naik KRL Commuter Line dan nemenin aku sampai Stasiun Tanjung Barat sebelum aku lanjut ke terminal."
+        },
+        {
+          "id": "dlg_24_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "hati hati yaa sayang di jalan ke Kampung Rambutan sampai Muara Enim, jangan lupa kabarin terus."
+        },
+        {
+          "id": "dlg_24_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "iyaa sayaaaaanggggggg, makasih udah selalu nemenin sampai Stasiun Tanjung Barat meski KRL-nya desek-desekan."
+        }
+      ],
+      "memoryUnlock": "mem_16"
+    },
+    {
+      "stageId": "stage_25_anniv3_prabowo_joke",
+      "stageNumber": 25,
+      "act": "Babak 5: Menuju Pelaminan (2026 – 17 Januari 2027)",
+      "title": "3rd Anniversary LDR & Rumus '17 Januari'",
+      "dateLabel": "7 Januari 2026",
+      "location": "Video Call LDR (Muara Enim <-> Bogor)",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "lantern-glow",
+        "round_heart_burst_001"
+      ],
+      "lines": [
+        {
+          "id": "nar_25_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "7 Januari 2026, anniversary kita yang ketiga—kali ini kita rayain jarak jauh lewat video call dan WhatsApp. Di tahun ini pula kita mulai serius nentuin tanggal nikah. Awalnya mau di hari spesial kita, 7 Januari 2027. Eh, ternyata jatuh di hari Kamis! Mana ada tamu yang bisa datang pas weekday? Jadi aku bercanda pakai rumus hitung-hitungan ala Prabowo: tambahin aja 10 hari biar pas hari Minggu, 17 Januari 2027!",
+          "voText": "Tujuh Januari dua ribu dua puluh enam, anniversary kita yang ketiga, kali ini kita rayain jarak jauh lewat video call dan WhatsApp. Di tahun ini pula kita mulai serius nentuin tanggal nikah. Awalnya mau di hari spesial kita, tujuh Januari dua ribu dua puluh tujuh. Eh, ternyata jatuh di hari Kamis! Mana ada tamu yang bisa datang pas weekday? Jadi aku bercanda pakai rumus hitung-hitungan ala Prabowo: tambahin aja sepuluh hari biar pas hari Minggu, tujuh belas Januari dua ribu dua puluh tujuh!"
+        },
+        {
+          "id": "dlg_25_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "happy anniversary ke-3 sayangkuu! eh tapi beneran nih 7 Januari 2027 hari Kamis, gimana dong?"
+        },
+        {
+          "id": "dlg_25_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "tenang sayaaaang, kita pakai rumus hitung-hitungan ala Prabowo aja: 7 tambah 10 jadi 17 Januari 2027, pas hari Minggu wkwkw!"
+        },
+        {
+          "id": "dlg_25_03",
+          "speaker": "salma",
+          "vo": false,
+          "text": "wkwk ada-ada aja bojim, yaudah deal ya Minggu 17 Januari 2027!"
+        }
+      ],
+      "memoryUnlock": null
+    },
+    {
+      "stageId": "stage_26_curug_bogor",
+      "stageNumber": 26,
+      "act": "Babak 5: Menuju Pelaminan (2026 – 17 Januari 2027)",
+      "title": "Berenang di Curug Bogor",
+      "dateLabel": "Juni 2026",
+      "location": "Curug / Air Terjun Bogor",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "waterfall",
+        "water-sparkle",
+        "sunbeams"
+      ],
+      "lines": [
+        {
+          "id": "nar_26_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Di pertengahan 2026, sebelum sibuk banget ngurus persiapan nikah, kita sempatkan main ke curug di Bogor. Airnya dingin dan jernih, kita berenang dan main air bareng—salah satu hari paling seru sebelum masuk fase panitia nikah.",
+          "voText": "Di pertengahan dua ribu dua puluh enam, sebelum sibuk banget ngurus persiapan nikah, kita sempatkan main ke curug di Bogor. Airnya dingin dan jernih, kita berenang dan main air bareng, salah satu hari paling seru sebelum masuk fase panitia nikah."
+        },
+        {
+          "id": "dlg_26_01",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "SERU BANGET KE CURUG SAYAAAANG, airnya segerrr banget!"
+        },
+        {
+          "id": "dlg_26_02",
+          "speaker": "salma",
+          "vo": false,
+          "text": "kan bener kataku seruu, untung kamu mau diajak berenang ke sinii!"
+        }
+      ],
+      "memoryUnlock": null
+    },
+    {
+      "stageId": "stage_27_prewedding_3ds",
+      "stageNumber": 27,
+      "act": "Babak 5: Menuju Pelaminan (2026 – 17 Januari 2027)",
+      "title": "Prewedding Pink & Denim + Nintendo 3DS",
+      "dateLabel": "November 2026",
+      "location": "Lokasi Outdoor Prewedding, Bogor",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "sunbeams",
+        "round_sparkle_burst_002"
+      ],
+      "lines": [
+        {
+          "id": "nar_27_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "November 2026, akhirnya sesi prewedding! Kita pilih konsep yang benar-benar 'kita banget': outfit pink dan denim, nuansa film look yang hangat, dan tentu saja bawa properti konsol favorit kita berdua—Nintendo 3DS.",
+          "voText": "November dua ribu dua puluh enam, akhirnya sesi prewedding! Kita pilih konsep yang benar-benar kita banget: outfit pink dan denim, nuansa film look yang hangat, dan tentu saja bawa properti konsol favorit kita berdua, Nintendo tiga D S."
+        },
+        {
+          "id": "dlg_27_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "kan cocok banget pink sama denim, mana bawa Nintendo 3DS lagi, gemess banget hasilnya nanti!"
+        },
+        {
+          "id": "dlg_27_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "iyaa sayaaaang, film look-nya dapet banget. habis ini tinggal hitung mundur ke 17 Januari!"
+        }
+      ],
+      "memoryUnlock": "mem_17"
+    },
+    {
+      "stageId": "stage_28_braja_mustika_finale",
+      "stageNumber": 28,
+      "act": "Babak 5: Menuju Pelaminan (2026 – 17 Januari 2027)",
+      "title": "Finale — Pintu Pelaminan: Braja Mustika",
+      "dateLabel": "Minggu, 17 Januari 2027",
+      "location": "Braja Mustika Convention Centre, Bogor",
+      "relationshipMode": "aku_kamu",
+      "vfx": [
+        "lantern-glow",
+        "round_heart_burst_001",
+        "round_firework_burst_002"
+      ],
+      "lines": [
+        {
+          "id": "nar_28_01",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Dan inilah akhirnya: Minggu, 17 Januari 2027, di Braja Mustika Convention Centre, Bogor. Melewati pergola pintu masuk dan foyer rotunda yang dipenuhi dinding kenangan kita, dari satu chat tiket pulang di Malang sampai akhirnya berdiri berdampingan di pelaminan. Terima kasih sudah berjalan sejauh ini denganku, Salma.",
+          "voText": "Dan inilah akhirnya: Minggu, tujuh belas Januari dua ribu dua puluh tujuh, di Braja Mustika Convention Centre, Bogor. Melewati pergola pintu masuk dan foyer rotunda yang dipenuhi dinding kenangan kita, dari satu chat tiket pulang di Malang sampai akhirnya berdiri berdampingan di pelaminan. Terima kasih sudah berjalan sejauh ini denganku, Salma."
+        },
+        {
+          "id": "dlg_28_01",
+          "speaker": "salma",
+          "vo": false,
+          "text": "masyaallah, akhirnya kita sampai di sini juga ya gantengkuu... dari Malang sampai ke pelaminan."
+        },
+        {
+          "id": "dlg_28_02",
+          "speaker": "adzril",
+          "vo": false,
+          "text": "makasih udah bertahan di setiap bab bareng aku ya sayaaaaanggggggg. sayangku cintaku cantikkuuuuu duniakuuuuuu."
+        },
+        {
+          "id": "nar_28_02",
+          "speaker": "narrator",
+          "vo": true,
+          "text": "Permainan ini boleh selesai di sini, tapi petualangan kita yang sesungguhnya baru saja dimulai. Selamat datang di 17 Januari 2027.",
+          "voText": "Permainan ini boleh selesai di sini, tapi petualangan kita yang sesungguhnya baru saja dimulai. Selamat datang di tujuh belas Januari dua ribu dua puluh tujuh."
+        }
+      ],
+      "memoryUnlock": "mem_18"
+    }
+  ]
+}

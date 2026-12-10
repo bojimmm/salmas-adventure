@@ -1,0 +1,312 @@
+{
+  "meta": {
+    "style": "16x16_pixel_art_cinema",
+    "virtualResolution": "480x270",
+    "letterboxBarHeightPx": 32,
+    "letterboxEaseMs": 450,
+    "bgmDuckGain": 0.3
+  },
+  "cutscenes": [
+    {
+      "stageId": "stage_04_bus_27trans",
+      "title": "Bus 27Trans: Malang -> Bogor",
+      "letterbox": true,
+      "camera": {
+        "microBobPx": 0.5,
+        "bobIntervalMs": 350,
+        "zoom": 1.0
+      },
+      "parallaxLayers": [
+        {
+          "name": "night_sky_mountains",
+          "speedPxPerSec": 4
+        },
+        {
+          "name": "java_trees_silhouette",
+          "speedPxPerSec": 18
+        },
+        {
+          "name": "toll_lampposts_glow",
+          "speedPxPerSec": 95
+        }
+      ],
+      "shots": [
+        {
+          "order": 1,
+          "type": "wide_exterior",
+          "durationMs": 4000,
+          "desc": "27Trans bus cruising night toll road"
+        },
+        {
+          "order": 2,
+          "type": "cabin_interior",
+          "durationMs": 8000,
+          "desc": "Warm lamp + passing headlight sweeps across faces"
+        },
+        {
+          "order": 3,
+          "type": "insert_closeup",
+          "durationMs": 3000,
+          "desc": "Shared 27Trans croissant & wired earphones"
+        }
+      ],
+      "foley": [
+        "bus_diesel_hum_loop",
+        "highway_wind_soft"
+      ]
+    },
+    {
+      "stageId": "stage_05_soekapi_7jan2023",
+      "title": "Soekapi Ciapus -> Midnight WA Language Shift",
+      "letterbox": true,
+      "camera": {
+        "dollyZoomFrom": 1.0,
+        "dollyZoomTo": 1.15,
+        "durationMs": 4500
+      },
+      "shots": [
+        {
+          "order": 1,
+          "type": "dolly_in",
+          "durationMs": 5000,
+          "desc": "Soekapi pine trees + sunbeams + Gunung Salak"
+        },
+        {
+          "order": 2,
+          "type": "time_lapse_cut",
+          "durationMs": 2000,
+          "desc": "Sunset dither transition to midnight bedroom"
+        },
+        {
+          "order": 3,
+          "type": "pixel_phone_ui",
+          "durationMs": 12000,
+          "desc": "WA bubbles 11:50 PM -> 12:00 AM + typing dots + lu_gue -> aku_kamu palette swap"
+        }
+      ],
+      "foley": [
+        "pine_wind",
+        "wa_typing_tick",
+        "wa_send_pop"
+      ]
+    },
+    {
+      "stageId": "stage_06_roadtrip_brv_ke_malang",
+      "title": "Honda BR-V Putih: Bogor -> Malang",
+      "letterbox": true,
+      "camera": {
+        "microBobPx": 1.0,
+        "bobIntervalMs": 400,
+        "zoom": 1.0
+      },
+      "parallaxLayers": [
+        {
+          "name": "distant_volcanoes",
+          "speedPxPerSec": 3
+        },
+        {
+          "name": "morning_clouds",
+          "speedPxPerSec": 8
+        },
+        {
+          "name": "rice_fields_rest_area",
+          "speedPxPerSec": 42
+        },
+        {
+          "name": "toll_guardrail_km_posts",
+          "speedPxPerSec": 130
+        }
+      ],
+      "shots": [
+        {
+          "order": 1,
+          "type": "side_tracking",
+          "durationMs": 6000,
+          "desc": "White Honda BR-V cruising Trans-Java Toll"
+        },
+        {
+          "order": 2,
+          "type": "dashboard_cutin",
+          "durationMs": 4000,
+          "desc": "Steering wheel, bouncing playlist widget, Salma handing drink"
+        },
+        {
+          "order": 3,
+          "type": "highway_montage",
+          "durationMs": 4000,
+          "desc": "Signposts Cikampek -> Semarang -> Solo -> Malang"
+        }
+      ],
+      "foley": [
+        "car_cruise_hum",
+        "radio_click"
+      ]
+    },
+    {
+      "stageId": "stage_12_tol_malang_bogor",
+      "title": "Honda BR-V Putih Sunset: Malang -> Bogor",
+      "letterbox": true,
+      "camera": {
+        "microBobPx": 0.5,
+        "bobIntervalMs": 450,
+        "zoom": 1.0
+      },
+      "shots": [
+        {
+          "order": 1,
+          "type": "rearview_mirror_insert",
+          "durationMs": 4000,
+          "desc": "Malang mountains shrinking in rear-view mirror"
+        },
+        {
+          "order": 2,
+          "type": "sunset_tracking",
+          "durationMs": 7000,
+          "desc": "Packed BR-V driving into golden-hour pixel sunset"
+        }
+      ],
+      "foley": [
+        "car_cruise_hum",
+        "soft_wind"
+      ]
+    },
+    {
+      "stageId": "stage_15_anniv1_wa_vc",
+      "title": "1st Anniversary Split-Screen WA & Video Call",
+      "letterbox": true,
+      "camera": {
+        "splitScreen": true,
+        "dividerPx": 2
+      },
+      "shots": [
+        {
+          "order": 1,
+          "type": "split_establishing",
+          "durationMs": 4000,
+          "desc": "Adzril desk lamp (left) vs Salma cool room (right), calendar 7 JAN 2024"
+        },
+        {
+          "order": 2,
+          "type": "pixel_videocall_overlay",
+          "durationMs": 8000,
+          "desc": "Scanline VC frame + timer + WA chat bubbles + heart burst"
+        }
+      ],
+      "foley": [
+        "phone_vibrate",
+        "vc_ring_soft",
+        "wa_send_pop"
+      ]
+    },
+    {
+      "stageId": "stage_23_mabar_roblox_minecraft",
+      "title": "LDR Mabar Roblox & Minecraft",
+      "letterbox": true,
+      "camera": {
+        "splitScreen": true,
+        "dividerPx": 2
+      },
+      "shots": [
+        {
+          "order": 1,
+          "type": "map_arc",
+          "durationMs": 3000,
+          "desc": "Glowing pixel line Muara Enim <-> Bogor"
+        },
+        {
+          "order": 2,
+          "type": "split_gaming",
+          "durationMs": 6000,
+          "desc": "Headset & new gamepad co-op animation"
+        }
+      ],
+      "foley": [
+        "gamepad_clicks",
+        "discord_join_chime"
+      ]
+    },
+    {
+      "stageId": "stage_24_krl_tanjung_barat",
+      "title": "KRL Desek-Desekan & Stasiun Tanjung Barat",
+      "letterbox": true,
+      "camera": {
+        "microBobPx": 1.0,
+        "bobIntervalMs": 280
+      },
+      "shots": [
+        {
+          "order": 1,
+          "type": "krl_interior",
+          "durationMs": 5000,
+          "desc": "Packed red-white KRL car, swaying straps, flashing dusk lights"
+        },
+        {
+          "order": 2,
+          "type": "platform_pullback",
+          "durationMs": 6000,
+          "desc": "Stasiun Tanjung Barat wave goodbye under rain & station lamps"
+        }
+      ],
+      "foley": [
+        "krl_rail_clack",
+        "krl_door_chime",
+        "rain_on_roof"
+      ]
+    },
+    {
+      "stageId": "stage_25_anniv3_prabowo_joke",
+      "title": "3rd Anniversary LDR & '+10 Hari' Calendar Gag",
+      "letterbox": true,
+      "camera": {
+        "splitScreen": true
+      },
+      "shots": [
+        {
+          "order": 1,
+          "type": "vc_split",
+          "durationMs": 5000,
+          "desc": "7 Jan 2026 LDR video call"
+        },
+        {
+          "order": 2,
+          "type": "calendar_gag_insert",
+          "durationMs": 6000,
+          "desc": "Jan 2027 pixel calendar: Kamis 7 -> '+10 HARI' bounce -> Minggu 17 + fireworks"
+        }
+      ],
+      "foley": [
+        "vc_connect",
+        "marker_circle_sfx",
+        "comedic_pop",
+        "firework_chime"
+      ]
+    },
+    {
+      "stageId": "stage_28_braja_mustika_finale",
+      "title": "Braja Mustika Pelaminan Finale",
+      "letterbox": true,
+      "camera": {
+        "cranePanY": 160,
+        "durationMs": 5000
+      },
+      "shots": [
+        {
+          "order": 1,
+          "type": "crane_down",
+          "durationMs": 5000,
+          "desc": "Entrance pergola panning down to Rotunda Foyer Dinding Kenangan"
+        },
+        {
+          "order": 2,
+          "type": "pelaminan_pullback",
+          "durationMs": 10000,
+          "desc": "Mahogany & Gold pelaminan, lantern-glow petals, wide crowd frame -> Credits"
+        }
+      ],
+      "foley": [
+        "warm_applause_soft",
+        "finale_chime"
+      ]
+    }
+  ]
+}

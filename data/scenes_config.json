@@ -1,0 +1,43 @@
+{
+  "virtualWidth": 480,
+  "virtualHeight": 270,
+  "pixelArt": true,
+  "startingStage": "stage_01_tiket_pulang",
+  "stageOrder": [
+    "stage_01_tiket_pulang",
+    "stage_02_salma_gaming",
+    "stage_03_fp_ub_malang",
+    "stage_04_bus_27trans",
+    "stage_05_soekapi_7jan2023",
+    "stage_06_roadtrip_brv_ke_malang",
+    "stage_07_sigura_gura_cafe",
+    "stage_08_batu_aerox",
+    "stage_09_boss_skripsi_fp_ub",
+    "stage_10_pane_e_pane_parfum",
+    "stage_11_yudisium_fp_ub",
+    "stage_12_tol_malang_bogor",
+    "stage_13_puncak_cisarua",
+    "stage_14_kebun_raya_dan_ciomas",
+    "stage_15_anniv1_wa_vc",
+    "stage_16_glass_house_dinner",
+    "stage_17_musim_kerja_2024",
+    "stage_18_wisuda_ub_malang",
+    "stage_19_bertahan_akhir_2024",
+    "stage_20_anniv2_bogor_bunga",
+    "stage_21_galeri_roh_jakarta",
+    "stage_22_muara_enim_kopi_salacca",
+    "stage_23_mabar_roblox_minecraft",
+    "stage_24_krl_tanjung_barat",
+    "stage_25_anniv3_prabowo_joke",
+    "stage_26_curug_bogor",
+    "stage_27_prewedding_3ds",
+    "stage_28_braja_mustika_finale"
+  ],
+  "weddingPalette": {
+    "mahogany": "#4c3229",
+    "dustyTaupe": "#bfa397",
+    "gold": "#d4af37"
+  },
+  "title": "Salma's Adventure",
+  "subtitle": "Dari Tiket Pulang ke Pelaminan"
+}

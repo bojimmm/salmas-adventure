@@ -1,0 +1,80 @@
+{
+  "items": [
+    {
+      "id": "seblak_malang",
+      "name": "Seblak Malang",
+      "type": "heal_hp",
+      "value": 40,
+      "desc": "Pedas hangat penambah semangat revisi."
+    },
+    {
+      "id": "pastry_pane",
+      "name": "Pastry Pane e Pane",
+      "type": "heal_hp",
+      "value": 60,
+      "desc": "Manis lembut perayaan lulus sidang kompre."
+    },
+    {
+      "id": "parfum_kompre",
+      "name": "Kado Parfum Kompre",
+      "type": "key_item",
+      "value": 0,
+      "desc": "Hadiah spesial dari Adzril usai sidang komprehensif."
+    },
+    {
+      "id": "kopi_soekapi",
+      "name": "Es Kopi Soekapi",
+      "type": "heal_sp",
+      "value": 30,
+      "desc": "Susu segar Ciapus pengingat 7 Januari 2023."
+    },
+    {
+      "id": "bunga_bogor",
+      "name": "Buket Bunga Bogor",
+      "type": "key_item",
+      "value": 0,
+      "desc": "Buket 2nd Anniversary yang dibeli dengan sepenuh hati."
+    },
+    {
+      "id": "nintendo_3ds",
+      "name": "Nintendo 3DS",
+      "type": "key_item",
+      "value": 0,
+      "desc": "Konsol favorit yang ikut difoto saat prewedding Pink & Denim."
+    }
+  ],
+  "skills": [
+    {
+      "id": "hati_hati",
+      "owner": "salma",
+      "name": "Hati-Hati Yaa Sayang",
+      "spCost": 10,
+      "effect": "heal_party_45",
+      "vfx": "spell_heal_001"
+    },
+    {
+      "id": "bismillah_shield",
+      "owner": "salma",
+      "name": "Bismillah Pasti Bisa",
+      "spCost": 8,
+      "effect": "buff_def",
+      "vfx": "spell_defense_up_001"
+    },
+    {
+      "id": "mantra_goodnight",
+      "owner": "adzril",
+      "name": "Sayangku Cintaku Cantikku",
+      "spCost": 15,
+      "effect": "heavy_damage_and_morale",
+      "vfx": "round_heart_burst_001"
+    },
+    {
+      "id": "gas_aerox",
+      "owner": "adzril",
+      "name": "Gas Aerox Merah",
+      "spCost": 10,
+      "effect": "fast_strike",
+      "vfx": "lightning_strike_001"
+    }
+  ]
+}

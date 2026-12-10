@@ -1,0 +1,130 @@
+{
+  "memories": [
+    {
+      "id": "mem_01",
+      "stageId": "stage_01_tiket_pulang",
+      "date": "Des 2021",
+      "title": "Chat Tiket Pulang",
+      "voText": "Siapa sangka, obrolan paling biasa soal tiket pulang dari Malang bisa jadi awal cerita sepanjang ini."
+    },
+    {
+      "id": "mem_02",
+      "stageId": "stage_02_salma_gaming",
+      "date": "Awal 2022",
+      "title": "Salma Gaming: Fruit Ninja & Zilong",
+      "voText": "Nama kontak legendaris yang lahir bukan karena mabar, tapi karena hobi potong buah dan cerita Zilong."
+    },
+    {
+      "id": "mem_03",
+      "stageId": "stage_03_fp_ub_malang",
+      "date": "2022",
+      "title": "FP UB & Aerox Merah",
+      "voText": "Dua anak Fakultas Pertanian UB yang makin hari makin sering pulang bareng naik Aerox seratus lima puluh lima merah."
+    },
+    {
+      "id": "mem_04",
+      "stageId": "stage_05_soekapi_7jan2023",
+      "date": "7–8 Jan 2023",
+      "title": "Soekapi Ciapus & Resmi Jadian",
+      "voText": "Pohon pinus Ciapus di siang hari, dan chat tengah malam yang resmi mengubah lu-gue menjadi aku-kamu."
+    },
+    {
+      "id": "mem_05",
+      "stageId": "stage_06_roadtrip_brv_ke_malang",
+      "date": "Awal 2023",
+      "title": "Road Trip Honda BR-V Putih",
+      "voText": "Ratusan kilometer Tol Trans-Jawa terasa singkat kalau kamu yang duduk di kursi sebelah."
+    },
+    {
+      "id": "mem_06",
+      "stageId": "stage_08_batu_aerox",
+      "date": "Pertengahan 2023",
+      "title": "Kabut Kota Batu",
+      "voText": "Dinginnya Batu, suara mesin Aerox merah, dan tawa kita di bawah kabut sore."
+    },
+    {
+      "id": "mem_07",
+      "stageId": "stage_09_boss_skripsi_fp_ub",
+      "date": "Agu 2023",
+      "title": "Pejuang Skripsi FP UB",
+      "voText": "Sempro, semhas, sampai kompre. Capeknya nyata, tapi lega dan bangganya jauh lebih besar."
+    },
+    {
+      "id": "mem_08",
+      "stageId": "stage_10_pane_e_pane_parfum",
+      "date": "Agu 2023",
+      "title": "Pane e Pane & Kado Parfum",
+      "voText": "Perayaan sidang komprehensif Salma di Pane e Pane, lengkap dengan sebotol parfum tanda bangga."
+    },
+    {
+      "id": "mem_09",
+      "stageId": "stage_11_yudisium_fp_ub",
+      "date": "20 Sep 2023",
+      "title": "Yudisium FP UB",
+      "voText": "Resmi menyandang gelar sarjana pertanian, siap berkemas pulang ke Bogor."
+    },
+    {
+      "id": "mem_10",
+      "stageId": "stage_13_puncak_cisarua",
+      "date": "Okt 2023",
+      "title": "Kebun Teh Puncak",
+      "voText": "Seminggu setelah pulang dari Malang, akhirnya kita bisa tarik napas lega di hijaunya Cisarua."
+    },
+    {
+      "id": "mem_11",
+      "stageId": "stage_16_glass_house_dinner",
+      "date": "Jan 2024",
+      "title": "Late 1st Anniversary di The Glass House",
+      "voText": "Sempat tertunda karena sibuk kerja di tanggal tujuh, tapi malam di The Glass House membayar semuanya."
+    },
+    {
+      "id": "mem_12",
+      "stageId": "stage_18_wisuda_ub_malang",
+      "date": "8–9 Jun 2024",
+      "title": "Wisuda UB di Malang",
+      "voText": "Kembali ke Malang demi toga dan kebaya. Dua hari berturut-turut yang penuh rasa syukur."
+    },
+    {
+      "id": "mem_13",
+      "stageId": "stage_20_anniv2_bogor_bunga",
+      "date": "7 Jan 2025",
+      "title": "Buket Bunga di Masa Sulit",
+      "voText": "Lagi kena layoff dan lagi bokek, tapi senyum Salma di toko bunga Bogor malam itu nggak ternilai harganya."
+    },
+    {
+      "id": "mem_14",
+      "stageId": "stage_21_galeri_roh_jakarta",
+      "date": "Jan 2025",
+      "title": "Galeri ROH Jakarta",
+      "voText": "Merayakan ulang tahun kedua di Galeri Er-O-Ha Jakarta, dan merasa jatuh cinta lagi di kereta pulang."
+    },
+    {
+      "id": "mem_15",
+      "stageId": "stage_22_muara_enim_kopi_salacca",
+      "date": "7 Jun 2025",
+      "title": "Kopi Salacca Cigombong",
+      "voText": "Pelukan hangat di tengah LDR Muara Enim dan Bogor, ditemani kopi dan bukit hijau Cigombong."
+    },
+    {
+      "id": "mem_16",
+      "stageId": "stage_24_krl_tanjung_barat",
+      "date": "2025–2026",
+      "title": "Peron Stasiun Tanjung Barat",
+      "voText": "Desek-desekan di KRL demi mengantarku sebelum naik bus ke Sumatera. Pengorbanan kecil yang selalu kuingat."
+    },
+    {
+      "id": "mem_17",
+      "stageId": "stage_27_prewedding_3ds",
+      "date": "Nov 2026",
+      "title": "Pink, Denim & Nintendo 3DS",
+      "voText": "Prewedding dengan nuansa film look, outfit pink denim, dan konsol kesayangan kita di tangan."
+    },
+    {
+      "id": "mem_18",
+      "stageId": "stage_28_braja_mustika_finale",
+      "date": "17 Jan 2027",
+      "title": "Braja Mustika — Pelaminan",
+      "voText": "Dari tujuh Januari ditambah sepuluh hari, sampai akhirnya kita resmi berdiri di pelaminan bersama."
+    }
+  ]
+}
